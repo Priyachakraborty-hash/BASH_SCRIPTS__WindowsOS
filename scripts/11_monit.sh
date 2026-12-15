@@ -15,7 +15,7 @@ else
    then
       echo "Process started successfully."
    else
-      echo "Process Starting Failed, contact the admin."
+      echo "Process Starting Failed contact the admin."
    fi
 fi
 echo "#####################################################"
